@@ -1,3 +1,9 @@
+# Git-flow-Workflow
+
+The master branch only holds working versions of the project. The develop branch is the branch we will be working on. When implementing a new feature you start with a feature branch based on the develop branch.
+
+The name of the feature branch will be feature/name-of-the-issue-in-kebab-case. If you work on an issue named "Project Base" the name of the branch would look like that: `feature/project-base`. If the issue is finished, your feature branch will be merged into the develop branch.
+
 # Docstrings
 
 Every docstring should contain a general description of the function, a description of the parameters and a description of the return value.
