@@ -2,7 +2,7 @@
 For the application itself, we are going to use Java 11 and the Framework Swing.
 
 ## Dependencies
-- GSON Library ([JAR-Download](https://search.maven.org/remotecontent?filepath=org/immutables/gson/2.8.8/gson-2.8.8.jar))
+- GSON Library ([JAR-Download](https://search.maven.org/remotecontent?filepath=com/google/code/gson/gson/2.8.6/gson-2.8.6.jar))
 
 ### Add Library in IntelliJ
 1. Open File -> Project Structure -> Libraries
