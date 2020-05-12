@@ -12,7 +12,7 @@ type(scope): message
 body
 ```
 * types: feat, fix, style, refactor
-* scope: e.g. editor (just the package you are working on)
+* scope: e.g. editor (just the package you are working on) or * for general changes
 * message: a short description of the changes
 * body: an optional longer description
 
