@@ -25,3 +25,4 @@ The entry point for the application is the MB.java in the General package.
 ### Elements on Map
 - Spawn Points
 - 2D Array with Map information (Obstacles 17x17)
+- Actual size is 19x19 because of the surroundings
