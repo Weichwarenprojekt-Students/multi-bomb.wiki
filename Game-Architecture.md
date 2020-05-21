@@ -26,3 +26,13 @@ The entry point for the application is the MB.java in the General package.
 - Spawn Points
 - 2D Array with Map information (Obstacles 17x17)
 - Actual size is 19x19 because of the surroundings
+
+### Normal Fields For Texture Packs
+- Each Field has a size of 256x256
+- Images for the fields should be the same size (height can be more)
+
+### Consumable Items
+- The image consists of an item image behind a bubble image
+- The image has a size of 256x256
+- The bubble is scaled down to 220x220
+- The item image is fitted behind the bubble image
