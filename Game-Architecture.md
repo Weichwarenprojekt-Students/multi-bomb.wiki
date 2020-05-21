@@ -36,3 +36,4 @@ The entry point for the application is the MB.java in the General package.
 - The image has a size of 256x256
 - The bubble is scaled down to 220x220
 - The item image is fitted behind the bubble image
+- The opacity of the item image should be around 80%
