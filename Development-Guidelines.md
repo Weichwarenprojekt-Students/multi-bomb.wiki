@@ -32,3 +32,23 @@ public int add(int param1, int param2) {
     return param1 + param2;
 }
 ```
+
+# Line Length
+If a function call exceeds the maximum line length, for example:
+```
+int sum = Math.sum(param1, param2, param3, param4, param5, param6, ...);
+```
+you should add some linebreaks to make it look like the following:
+```
+int sum = Math.sum(
+    param1,
+    param2,
+    param3,
+    param4,
+    param5,
+    param6,
+    ...
+);
+```
+
+
