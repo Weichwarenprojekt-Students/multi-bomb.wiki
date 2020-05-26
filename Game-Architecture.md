@@ -28,7 +28,9 @@ The entry point for the application is the MB.java in the General package.
 - Actual size is 19x19 because of the surroundings
 
 ### Normal Fields For Texture Packs
-- Each Field has a size of 256x256
+- Each field has a size of 256x256
+- Each sprite for a field has a size of 300x400
+- The center of the image is at 150x262
 - Images for the fields should be the same size (height can be more)
 
 ### Consumable Items
