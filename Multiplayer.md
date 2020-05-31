@@ -9,6 +9,7 @@ In-Game
 - Item action `{id:1, data: {type: a, pos:[x,y]}}` where a is the id of the item and x and y are positions in the 2D array of the map
 - Hit `{id:3, data: player_id}`
 - Item collected
+- Field destroyed
 - Game end `{id:4, winner: player_id}` (ranking?) ???
 
 Lobby management
