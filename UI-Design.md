@@ -11,3 +11,6 @@
 
 # Detailed Lobby View
 ![Detailed Lobby View](https://user-images.githubusercontent.com/56531978/83399385-65ea5500-a401-11ea-8ed6-6865c9eb9657.png)
+
+# Game View
+![Game View](https://user-images.githubusercontent.com/56531978/83400907-fc1f7a80-a403-11ea-8d60-fd295d901273.png)
