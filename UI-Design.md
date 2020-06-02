@@ -74,7 +74,6 @@ With this class you can then create a list view showing a title and a descriptio
 MBListView<TextItem> list = new MBListView<>();
 list.addItem(new TextItem("test1", "desc1"));
 list.addItem(new TextItem("test2", "desc2"));
-MBScrollView scroll = new MBScrollView(list);
 ```
 The items can be removed by calling:
 ```
