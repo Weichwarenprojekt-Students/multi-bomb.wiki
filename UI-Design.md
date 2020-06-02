@@ -10,6 +10,16 @@
 - ListView
 - Toast
 
+## Scroll View (MBScrollView)
+The scroll view makes a JPanel scrollable.
+```
+JPanel panel = new JPanel();
+panel.setBounds(0, 0, 400, 700); 
+MBScrollView scroll = new MBScrollView(list);
+addComponent(scroll, () -> scroll.setBounds(0, 0, 400, 400));
+```
+In this example, the panel will change its width to the width of the scroll view but will maintain its height. The scroll view will wrap the panel into a 400x400 box and will make it scrollable.
+
 # Server View
 ![Server View](https://user-images.githubusercontent.com/56531978/83397971-c75cf480-a3fe-11ea-9a6b-59bf74861600.png)
 
