@@ -81,13 +81,13 @@ list.removeItem(<index>)
 ```
 
 ## Dialog (MBDialog)
-The dialog shows and highlights the content of a panel. The dialog should be the first element you add to make it appear above every other element.
-
-This will add the component to an MBPanel. Now simply call `dialog.open()` to show the dialog.
+The dialog shows and highlights the content of a panel. The dialog can be called from every MBPanel.
 ```
-MBDialog dialog = new MBDialog(<panel>);
-addComponent(dialog, () -> dialog.setBounds(0, 0, getWidth(), getHeight()));
+JPanel panel = new JPanel();
+panel.setBounds(0, 0, 400, 400);
+showDialog(panel);
 ```
+This will show an empty dialog with the measurements 400x400.
 
 ## Slider (MBSlider)
 The slider can be used to get a percentage input from the user. The value range is 0 to 100.
@@ -100,16 +100,16 @@ addComponent(slider, () -> slider.setBounds(20, 20, 200, 50));
 ```
 
 ## Toast-Messages (MBToast)
-Toasts are used for notifications.
+Toasts are used for notifications. They can be used in every MBPanel.
 
 A positive notification can be displayed with:
 ```
-MBToast.success("Success!", "Something was successful!")
+toastSuccess("Success!", "Something was successful!")
 ```
 
 A negative notification can be displayed with:
 ```
-MBToast.error("Error!", "Something went wrong!")
+toastError("Error!", "Something went wrong!")
 ```
 
 # Server View
