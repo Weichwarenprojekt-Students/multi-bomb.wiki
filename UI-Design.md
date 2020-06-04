@@ -26,7 +26,7 @@ The list view shows any type of data. A single item will be displayed as JLabel.
 The first thing you need is a class extending the Item base class:
 
 ```
-private static class TextItem extends MBListView.Item {
+private class TextItem extends MBListView.Item {
 
     /**
      * The label displaying the name
