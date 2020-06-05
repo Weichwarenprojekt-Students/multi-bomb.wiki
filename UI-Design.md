@@ -45,7 +45,6 @@ private class TextItem extends MBListView.Item {
     public TextItem(String name, String description) {
         // Initialize
         super(name);
-        setBounds(0, 0, 200, 100);
         setLayout(null);
 
         // Add the content
