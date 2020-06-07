@@ -10,6 +10,17 @@
 - ListView
 - Toast
 
+## Image View (MBImage)
+The image view helps to scale the images.
+```
+MBImage image;
+image = new MBImage("General/crown_change.png", () -> {
+    image.width = getWidth();
+    image.height = getHeight();
+});
+```
+In this example, the image would be rescaled to the parent's size every time the parent resizes.
+
 ## Scroll View (MBScrollView)
 The scroll view makes a JPanel scrollable.
 ```
