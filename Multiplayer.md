@@ -1,19 +1,51 @@
-## Communication
+# Messages
+Every message extends the base class Message, containing a type.
+The type defines how the server handles the message.
 
-### Message formats
+## General
+- **ErrorMessage:** General message containing a string for errors
 
-General format `{id: x, data: y}`
+## REST-Messages
+- **CreateLobby:** Unique lobby name and name of the host
+- **JoinLobby:** Name of the lobby and of the player
+- **LobbyInfo:** List of active lobbies on the server
+- **ServerInfo:** Necessary Information about the server
 
-In-Game
-- Position `{id:0, data: [x,y,o]}` where x and y are coordinates on the map and o is the orientation
-- Item action `{id:1, data: {type: a, pos:[x,y]}}` where a is the id of the item and x and y are positions in the 2D array of the map
-- Hit `{id:3, data: player_id}`
-- Item collected
-- Field destroyed
-- Game end `{id:4, winner: player_id}` (ranking?) ???
+## Socket-Messages
+- **CloseConnection:** Empty message for closing a connection
+- **FieldDestroyed:** Position of a destroyed field
+- **GameState:** Actual game state
+- **ItemAction:** Describes the position where a player used an item
+- **ItemCollected:** Describes the position where a player collected an item
+- **LobbyState:** All the information about the lobby (players, lobby, etc.)
+- **PlayerState:** State of a player during the game
+- **Position:** The player's position and direction of looking
 
-Lobby management
-- game start
-- "you are lobby leader"
-- player joined/left
-- map data
+# REST API
+## Server Information
+Returns information about the server.
+
+* **Route:**   `/server`
+* **Method:**   `GET`
+* **Message:**   `ServerInfo`
+
+## Lobby Information
+Returns information about the server's lobbies.
+
+* **Route:**   `/lobby`
+* **Method:**   `GET`
+* **Message:**   `ServerInfo`
+
+## Create Lobby
+Create a lobby.
+
+* **Route:**   `/lobby`
+* **Method:**   `POST`
+* **Message:**   `CreateLobby`
+
+## Join Lobby
+Join a lobby.
+
+* **Route:**   `/lobby`
+* **Method:**   `POST`
+* **Message:**   `JoinLobby`
