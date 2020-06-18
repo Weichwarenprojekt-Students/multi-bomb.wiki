@@ -49,3 +49,6 @@ Join a lobby.
 * **Route:**   `/lobby`
 * **Method:**   `POST`
 * **Message:**   `JoinLobby`
+
+# Multiplayer Session
+![Multiplayer Session](https://user-images.githubusercontent.com/56531978/85026054-7a0bb180-b178-11ea-9291-84f190c374cf.png)
