@@ -9,6 +9,7 @@
 - Dialog
 - ListView
 - Toast
+- Title
 
 ## Image View (MBImage)
 The image view helps to scale the images.
@@ -120,6 +121,19 @@ toastSuccess("Success!", "Something was successful!")
 A negative notification can be displayed with:
 ```
 toastError("Error!", "Something went wrong!")
+```
+
+## Title (MBTitle)
+The title is used for example as a replacement for the logo.
+You can simply hand over as many strings as you want and they will be fitted into a white rectangle.
+```
+MBTitle title = new MBTitle("Multi Bomb");
+addComponent(title, () -> title.setBounds(
+    (getWidth() - title.getWidth()) / 2,
+    MARGIN,
+    title.getWidth(),
+    title.getHeight())
+);
 ```
 
 # Server View
