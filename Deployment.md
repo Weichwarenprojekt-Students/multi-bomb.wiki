@@ -9,3 +9,6 @@
 1. Open Build -> Build Artifacts...
 2. Click on Build
 The jar can then be found in the specified output directory (should be something like "out/artifacts/Multi_Bomb_jar/")
+
+## Create Installer
+https://docs.oracle.com/en/java/javase/14/docs/specs/man/jpackage.html
