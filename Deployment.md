@@ -11,15 +11,17 @@
 The jar can then be found in the specified output directory (should be something like "out/artifacts/Multi_Bomb_jar/")
 
 ## Create Installer
+The logos can be found in the "Resources.General" package.
+
 ### Debian Or RPM Package
 Simply run this command in the folder where the **Multi-Bomb.jar** and the **icon.ico** are located at (only possible if you run jpackage on linux):
 ```
 jpackage \
     --input . \
     --name Multi-Bomb \
-    --main-jar .\Multi-Bomb.jar \
+    --main-jar Multi-Bomb.jar \
     --type deb \
-    --icon .\icon.ico \
+    --icon icon.png \
     --linux-shortcut
 ```
 For rpm just change the **--type** from **deb** to **rpm**.
