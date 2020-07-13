@@ -11,16 +11,25 @@
 The jar can then be found in the specified output directory (should be something like "out/artifacts/Multi_Bomb_jar/")
 
 ## Create Installer
-Create debian package with shortcut (only possible on linux):
+### Debian Or RPM Package
+Simply run this command in the folder where the **Multi-Bomb.jar** and the **icon.ico** are located at (only possible if you run jpackage on linux):
 ```
 jpackage \
     --input . \
     --name Multi-Bomb \
-    --main-jar Multi-Bomb.jar \
-    --linux-shortcut \
+    --main-jar .\Multi-Bomb.jar \
     --type deb \
-    --icon <path_to_icon_in_general>
+    --icon .\icon.ico \
+    --linux-shortcut
 ```
+For rpm just change the **--type** from **deb** to **rpm**.
 
-For further information:
+### Windows Installer
+Simply run this command in the folder where the **Multi-Bomb.jar** and the **icon.ico** are located at (only possible if you run jpackage on windows):
+```
+jpackage --input . --name Multi-Bomb --main-jar .\Multi-Bomb.jar --type msi --icon .\icon.ico --win-shortcut --win-menu
+```
+For exe just change the **--type** from **msi** to **exe** 
+
+### Further Information
 https://docs.oracle.com/en/java/javase/14/docs/specs/man/jpackage.html
