@@ -10,6 +10,7 @@
 - ListView
 - Toast
 - Title
+- Input Dialog
 
 ## Image View (MBImage)
 The image view helps to scale the images.
@@ -133,6 +134,16 @@ addComponent(title, () -> title.setBounds(
     MARGIN,
     title.getWidth(),
     title.getHeight())
+);
+```
+
+## Input Dialog (MBInputDialog)
+The input dialog can be used for requesting a simple name from the user.
+```
+showDialog(new MBInputDialog(<title>, <default_value>, <max_length>, name -> {
+         System.out.println(name);
+    }),
+    () -> {}
 );
 ```
 
