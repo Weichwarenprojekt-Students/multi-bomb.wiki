@@ -32,7 +32,7 @@ For rpm just change the **--type** from **deb** to **rpm**.
 ### Windows Installer
 Simply run this command in the folder where the **Multi-Bomb.jar** and the **icon.ico** are located at (only possible if you run jpackage on windows):
 ```
-jpackage --input . --name Multi-Bomb --main-jar .\Multi-Bomb.jar --type msi --icon .\icon.ico --win-shortcut --win-menu
+jpackage --input . --name Multi-Bomb --main-jar .\Multi-Bomb.jar --type msi --icon .\icon.ico --copyright "GPL-3.0 License" --description "Multiplayer Bomberman" --app-version 1.0 --win-shortcut --win-menu
 ```
 For exe just change the **--type** from **msi** to **exe** 
 
