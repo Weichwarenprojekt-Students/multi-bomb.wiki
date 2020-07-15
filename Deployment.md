@@ -24,7 +24,7 @@ jpackage \
     --icon icon.png \
     --copyright "GPL-3.0 License" \
     --description "Multiplayer Bomberman" \
-    --app-version "v1.0" \
+    --app-version 1.0 \
     --linux-shortcut
 ```
 For rpm just change the **--type** from **deb** to **rpm**.
