@@ -18,8 +18,11 @@ The type defines how the server handles the message.
 - **ItemAction:** Describes the position where a player used an item
 - **ItemCollected:** Describes the position where a player collected an item
 - **LobbyState:** All the information about the lobby (players, lobby, etc.)
+- **Map:** The map that was selected
+- **New Item:** Message of the server when a new item spawns
 - **PlayerState:** State of a player during the game
 - **Position:** The player's position and direction of looking
+- **Respawn:** Makes the player respawn
 
 # REST API
 ## Server Information
