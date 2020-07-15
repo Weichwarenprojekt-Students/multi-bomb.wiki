@@ -20,12 +20,12 @@ jpackage \
     --input . \
     --name Multi-Bomb \
     --main-jar Multi-Bomb.jar \
-    --type deb \
     --icon icon.png \
     --copyright "GPL-3.0 License" \
     --description "Multiplayer Bomberman" \
     --app-version 1.0 \
-    --linux-shortcut
+    --linux-shortcut \
+    --type deb
 ```
 For rpm just change the **--type** from **deb** to **rpm**.
 
