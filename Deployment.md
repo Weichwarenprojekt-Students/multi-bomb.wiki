@@ -14,7 +14,7 @@ The jar can then be found in the specified output directory (should be something
 The logos can be found in the "Resources.General" package.
 
 ### Debian Or RPM Package
-Simply run this command in the folder where the **Multi-Bomb.jar** and the **icon.ico** are located at (only possible if you run jpackage on linux):
+Simply run this command in the folder where the **Multi-Bomb.jar** and the **icon.png** are located at (only possible if you run jpackage on linux):
 ```
 jpackage \
     --input . \
